@@ -85,6 +85,12 @@ Frontend runs at:
 
 http://localhost:5173
 
+## Live Demo
+
+Check out the live application here:
+
+[Real-Time Chat Application](https://real-time-chat-mu-wheat.vercel.app/)
+
 ## Author
 
 Aryan Solanki
