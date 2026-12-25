@@ -33,16 +33,17 @@ function App() {
         },
       ]);
     });
+
     socket.on("user-left", (name) => {
-  setMessages((prev) => [
-    ...prev,
-    {
-      username: "System",
-      message: `${name} left the room`,
-      time: new Date().toLocaleTimeString(),
-    },
-  ]);
-});
+      setMessages((prev) => [
+        ...prev,
+        {
+          username: "System",
+          message: `${name} left the room`,
+          time: new Date().toLocaleTimeString(),
+        },
+      ]);
+    });
 
     return () => {
       socket.off("connect");
@@ -103,6 +104,8 @@ function App() {
 
           <form onSubmit={joinRoom}>
             <input
+              id="username"
+              name="username"
               type="text"
               placeholder="Enter your username"
               value={username}
@@ -110,6 +113,8 @@ function App() {
             />
 
             <input
+              id="room"
+              name="room"
               type="text"
               placeholder="Enter room name"
               value={room}
@@ -139,9 +144,7 @@ function App() {
               <div
                 key={index}
                 className={
-                  msg.username === username
-                    ? "message own"
-                    : "message"
+                  msg.username === username ? "message own" : "message"
                 }
               >
                 <strong>{msg.username}</strong>
@@ -153,6 +156,8 @@ function App() {
 
           <form className="message-form" onSubmit={sendMessage}>
             <input
+              id="message"
+              name="message"
               type="text"
               placeholder="Type your message..."
               value={message}
