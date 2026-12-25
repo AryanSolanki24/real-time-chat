@@ -1,16 +1,90 @@
-# React + Vite
+# Real-Time Chat Application 💬
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time chat application built using React, Node.js, Express and Socket.IO. Users can join chat rooms and exchange messages instantly.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Real-time messaging
+- Multiple chat rooms
+- Join room functionality
+- Leave room notifications
+- User joined notifications
+- Live connection status
+- Responsive user interface
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Node.js
+- Express.js
+- Socket.IO
+- CSS
+- JavaScript
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+real-time-chat/
+├── public/
+├── server/
+│   ├── index.js
+│   └── package.json
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── package.json
+└── README.md
+```
+
+## Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/AryanSolanki24/real-time-chat.git
+```
+
+### 2. Install frontend dependencies
+
+```bash
+npm install
+```
+
+### 3. Install backend dependencies
+
+```bash
+cd server
+npm install
+```
+
+## Run the Application
+
+### Start Backend
+
+Open a terminal inside the `server` folder:
+
+```bash
+node index.js
+```
+
+Backend runs at:
+
+http://localhost:5000
+
+### Start Frontend
+
+Open another terminal in the main project folder:
+
+```bash
+npm run dev
+```
+
+Frontend runs at:
+
+http://localhost:5173
+
+## Author
+
+Aryan Solanki
